@@ -1,8 +1,0 @@
-{
-  "id": "discordstatusbot",
-  "name": "Discord Status Bot",
-  "version": "$version",
-  "description": "$description",
-  "main": "$main",
-  "authors": ["$author"]
-}
